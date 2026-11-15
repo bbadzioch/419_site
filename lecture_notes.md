@@ -84,15 +84,15 @@ chapters:
       complete: true 
     - title: "21. Ideals and quotient rings"
       textbook: "Ch. 14"
-      publish: false
+      publish: true
       complete: true
     - title: "22. Ring homomorphisms"
       textbook: "Ch. 15"
-      publish: false
+      publish: true
       complete: true
     - title: "23. Rings of polynomials"
       textbook: "Ch. 16"
-      publish: false
+      publish: true
       complete: true
     - title: "24. Unique factorization domains"
       textbook: "Ch. 18"
@@ -103,7 +103,11 @@ chapters:
       publish: false
       complete: true
     - title: "26. PIDs and UFDs"
-      textbook: "Ch. 17, 18"
+      textbook: "Ch. 18"
+      publish: false
+      complete: true
+    - title: "26. Factorization in rings of polynomials"
+      textbook: "Ch. 17"
       publish: false
       complete: true
 
