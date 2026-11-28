@@ -96,19 +96,19 @@ chapters:
       complete: true
     - title: "24. Unique factorization domains"
       textbook: "Ch. 18"
-      publish: false
+      publish: true
       complete: true
     - title: "25. Prime elements and UFDs "
       textbook: "Ch. 18"
-      publish: false
+      publish: true
       complete: true
     - title: "26. PIDs and UFDs"
       textbook: "Ch. 18"
-      publish: false
+      publish: true
       complete: true
     - title: "26. Factorization in rings of polynomials"
       textbook: "Ch. 17"
-      publish: false
+      publish: true
       complete: true
 
 
